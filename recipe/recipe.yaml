@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "5.12.0"
+  version: "5.12.1"
 
 package:
   name: certbot
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/certbot/certbot-${{ version }}.tar.gz
-  sha256: e97419410ef125091882fbd8b14229d3a743c563724a354d682ad639a45fee96
+  sha256: d67de28e1016ccdcd050d5fda8e95718d5692db6171509936dcd01e10ee83693
 
 build:
   number: 0
